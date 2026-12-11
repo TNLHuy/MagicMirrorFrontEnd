@@ -1,0 +1,37 @@
+.jarvis-visualizer {
+  --accent-rgb: 34, 211, 238;
+  position: relative;
+  width: min(var(--jarvis-size, 440px), 76vw, 70vh);
+  aspect-ratio: 1;
+  flex: none;
+  isolation: isolate;
+}
+.jarvis-visualizer [hidden] { display: none !important; }
+.jarvis-canvas {
+  position: absolute;
+  left: -16%; top: -16%; width: 132%; height: 132%;
+  pointer-events: none;
+}
+.jarvis-logo {
+  position: absolute; z-index: 2;
+  left: 22.5%; top: 22.5%; width: 55%; height: 55%;
+  object-fit: contain; pointer-events: none;
+}
+.jarvis-classic { position: absolute; inset: 0; }
+.jarvis-ring { position: absolute; object-fit: contain; pointer-events: none; }
+.jarvis-ring-outer {
+  inset: 0; width: 100%; height: 100%; opacity: .3;
+  animation: jarvis-spin 18s linear infinite reverse;
+  filter: drop-shadow(0 0 20px rgba(var(--accent-rgb), .6));
+}
+.jarvis-ring-inner {
+  inset: 10%; width: 80%; height: 80%; opacity: .5;
+  animation: jarvis-spin 9s linear infinite;
+  filter: drop-shadow(0 0 25px rgba(var(--accent-rgb), .8));
+}
+.jarvis-visualizer:not([data-state="idle"]) .jarvis-ring { opacity: 1; }
+.jarvis-bars { position: absolute; inset: 16.666%; width: 66.666%; height: 66.666%; overflow: visible; fill: rgb(var(--accent-rgb)); }
+@keyframes jarvis-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .jarvis-visualizer *, .jarvis-visualizer *::before { animation: none !important; transition: none !important; }
+}

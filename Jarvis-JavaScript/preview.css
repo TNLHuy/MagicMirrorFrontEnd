@@ -1,0 +1,15 @@
+:root { color-scheme: dark; --accent-rgb: 34, 211, 238; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #000; color: #e7faff; font: 15px/1.5 Arial, sans-serif; }
+main { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 16px; }
+#jarvis { display: flex; justify-content: center; margin-bottom: 30px; }
+#state-label { margin: 0 0 20px; min-height: 24px; color: #a9dfeb; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+button, select { color: #dff9ff; background: #08181d; border: 1px solid #34616c; border-radius: 6px; padding: 10px 14px; font: inherit; }
+button { cursor: pointer; }
+button:hover { background: #13313b; }
+button[aria-pressed="true"] { background: #15414e; border-color: #52d2ec; }
+button:focus-visible, select:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.mode-label { margin: 24px 0 8px; color: #a9dfeb; }
+select { width: min(280px, 100%); }
+::selection { background: #20667a; color: white; }

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>Jarvis</title>
+  <link rel="stylesheet" href="modules/MMM-Jarvis/MMM-Jarvis.css">
+  <link rel="stylesheet" href="modules/MMM-Jarvis/phase.css">
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="modules/MMM-Jarvis/JarvisVisuals.js"></script>
+  <script defer src="modules/MMM-Jarvis/JarvisVisualizer.js"></script>
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <main>
+    <div id="jarvis"></div>
+    <p id="state-label" role="status">Đang chờ</p>
+    <div class="controls" role="group" aria-label="Trạng thái Jarvis">
+      <button type="button" data-state="idle" aria-pressed="true">Đứng chờ</button>
+      <button type="button" data-state="listening" aria-pressed="false">Lắng nghe</button>
+      <button type="button" data-state="thinking" aria-pressed="false">Suy nghĩ</button>
+    </div>
+    <label class="mode-label" for="mode">Kiểu hiển thị</label>
+    <select id="mode">
+      <option value="frequency-ring">Voice Core</option>
+      <option value="classic-rings">Classic Rings</option>
+      <option value="arc-reactor">Arc Reactor</option>
+      <option value="sphere-nodes">Sphere Nodes</option>
+      <option value="quarter-rings">Quarter Rings</option>
+      <option value="original">Original HUD</option>
+    </select>
+  </main>
+</body>
+</html>
